@@ -1,0 +1,50 @@
+ssh-keygen -t ed25519 -C "leodai2000@hotmail.com"
+
+private key , public key unter .ssh generiert.
+
+
+
+
+git remote -v
+
+git config --list
+
+git config --global user.name "ldev"
+git config --global user.email "leodai2000@hotmail.com"
+
+
+
+git remote add origin git@github.com:leogb2000/tasklist.git
+
+git push -u origin main
+
+
+
+prompt 1:
+
+Stelle das Projekt vollständig auf die Zielstruktur aus AGENTS.md um:
+
+1. pom.xml anpassen:
+   - Ändere <groupId> auf `de.nrw.tasklist`
+   - Ändere <artifactId> auf `tasklist`
+   - Ändere <name> (falls vorhanden) auf `Tasklist`
+   - Prüfe alle weiteren Einträge, Properties oder Plugin-Konfigurationen in der pom.xml auf alte `com.example`- oder `app`-Verweise und passe sie an.
+
+2. Packages und Java-Dateien umstellen:
+   - Verschiebe alle Java-Klassen unter `src/main/java` und `src/test/java` von `com.example` (inkl. Unterpaketen wie `base.ui` und `examplefeature`) nach `de.nrw.tasklist`.
+   - Aktualisiere alle `package`-Deklarationen, `import`-Statements (gemäß Import-Reihenfolge in AGENTS.md) sowie Referenzen in Tests, Konfigurationsdateien und Ressourcen.
+   - Entferne anschließend die leeren Verzeichnisse unter `com/example`.
+
+3. Prüfung:
+   - Führe `mvnw.cmd test` (bzw. `./mvnw test`) aus und stelle sicher, dass der Build ohne Fehler kompiliert und alle Tests bestehen.
+   - Zeige am Ende eine kurze Zusammenfassung der geänderten Dateien.
+
+
+
+
+git Status
+
+git add .
+
+git commit -m "Refactor package to de.nrw.tasklist and add AGENTS.md"
+
