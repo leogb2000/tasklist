@@ -4,7 +4,7 @@
     <!-- Project from https://start.vaadin.com/3be90e04-8b62-44b0-8212-8ec2555f89b6 -->
     <groupId>de.nrw.tasklist</groupId>
     <artifactId>tasklist</artifactId>
-    <version>1.0</version>
+    <version>1.0.0</version>
     <name>Tasklist</name>
     <packaging>jar</packaging>
     
