@@ -2,9 +2,10 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <!-- Project from https://start.vaadin.com/3be90e04-8b62-44b0-8212-8ec2555f89b6 -->
-    <groupId>com.example</groupId>
-    <artifactId>app</artifactId>
-    <version>1.0-SNAPSHOT</version>
+    <groupId>de.nrw.tasklist</groupId>
+    <artifactId>tasklist</artifactId>
+    <version>1.0</version>
+    <name>Tasklist</name>
     <packaging>jar</packaging>
     
     <properties>
